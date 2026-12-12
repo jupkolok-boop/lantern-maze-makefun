@@ -1,0 +1,8 @@
+{
+  "name": "lantern-maze",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lantern Maze \u2014 original browser maze for make.fun best-maze-game bounty",
+  "license": "MIT"
+}
